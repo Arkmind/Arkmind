@@ -3,7 +3,6 @@
 <div align="center">
   
 [![Toulouse](https://img.shields.io/badge/📍_Based_in-Toulouse,_France-blue?style=flat-square)](https://goo.gl/maps/NLGWBMhyTzP2)
-[![LacourDigital](https://img.shields.io/badge/🎨_Design-lacourdigital.com-orange?style=flat-square)](https://lacourdigital.com/)
 [![Scriptor Artis](https://img.shields.io/badge/🚀_Company-Scriptor_Artis-green?style=flat-square)](https://www.scriptor-artis.com/)
 [![Pathfilter](https://img.shields.io/badge/👨🏻‍💼_CTO-Pathfilter-blue?style=flat-square)](https://pathfilter.app/)
 
@@ -67,13 +66,6 @@ A SaaS solution that helps customers find the right products through intuitive q
 **My Role:** Leading technical architecture, development strategy, and implementation of the platform.
 
 **Pricing Model:** Usage-based (6% per transaction for standard, custom for business)
-
-### [Lacour Digital](https://lacourdigital.com/) - Creative Digital Studio
-Creative projects and digital content production including:
-- 🎬 Video production and demo reels
-- 🎮 WebGL games (Snuck game)
-- 🎭 Traditional Japanese storytelling (Rakugo)
-- 📸 Digital art and photography archives
 
 ---
 
