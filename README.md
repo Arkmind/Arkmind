@@ -1,223 +1,39 @@
-# Hi there, I'm Arky (Andy Sant) 👋
+<p><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/bridge-night.svg"
+><img align="top" width="100%" src="assets/bridge-day.svg" alt="The name ARKY as four brick buildings on a bridge in Toulouse, with a cyclist riding past"
+></picture><a href="https://github.com/Arkmind/seedy"><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/seedy-night.svg"
+><img align="top" width="25.0592%" src="assets/seedy-day.svg" alt="Seedy"
+></picture></a><a href="https://github.com/Arkmind/shadmission"><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/shadmission-night.svg"
+><img align="top" width="25.0592%" src="assets/shadmission-day.svg" alt="Shadmission"
+></picture></a><a href="https://github.com/Arkmind/trankil"><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/trankil-night.svg"
+><img align="top" width="25.0592%" src="assets/trankil-day.svg" alt="Trankil"
+></picture></a><a href="https://pathfilter.app/"><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/pathfilter-night.svg"
+><img align="top" width="24.82%" src="assets/pathfilter-day.svg" alt="Pathfilter"
+></picture></a><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/river-night.svg"
+><img align="top" width="100%" src="assets/river-day.svg" alt="A barge going down the river under the bridge"
+></picture></p>
 
-<div align="center">
-  
-[![Toulouse](https://img.shields.io/badge/📍_Based_in-Toulouse,_France-blue?style=flat-square)](https://goo.gl/maps/NLGWBMhyTzP2)
-[![Scriptor Artis](https://img.shields.io/badge/🚀_Company-Scriptor_Artis-green?style=flat-square)](https://www.scriptor-artis.com/)
-[![Pathfilter](https://img.shields.io/badge/👨🏻‍💼_CTO-Pathfilter-blue?style=flat-square)](https://pathfilter.app/)
+Hi, I'm Andy Sant, Arky on here. I'm a web engineer in Toulouse. I work across the stack, but the front end is the part I love, and I like taking a thing all the way from the first sketch to production.
 
-</div>
+By day I'm at [Scriptor Artis](https://www.scriptor-artis.com/), working on AI tools that help companies find and use what they know. I'm also CTO and co-founder of Pathfilter.
 
-## 🎩 Wearing Many Hats
+### Under the arches
 
-I'm a **Web Engineer** specialized in **React, TypeScript, and Next.js**, with a strong focus on front-end development while maintaining full-stack expertise. I believe in building products from **idea → design → code → production**, combining technical depth with product thinking and user-centered design.
+**[Seedy](https://github.com/Arkmind/seedy)** is a Jellyfin client for the browser, Android phones and Android TV. The home screen learns what you actually watch, and requests sit right next to your library. The jellyfish is called Medu.
 
-**Current Roles:**
-- 👨‍💻 **Web Engineer @ Scriptor Artis** - Building AI-powered knowledge management solutions
-- 🚀 **CTO @ Pathfilter** - Leading technical strategy and development
-- 🎯 **Product Owner** - Defining vision and roadmap
-- 🔄 **Scrum Master** - Facilitating agile teams
-- 🎨 **UX/UI Designer** - Creating intuitive experiences
-- 🤖 **AI Engineer** - Implementing intelligent solutions
-- 🚀 **DevOps Practitioner** - Automating deployment pipelines
-- 🔒 **Cybersecurity Enthusiast** - Passionate about security (non-professionally)
+**[Shadmission](https://github.com/Arkmind/shadmission)** is a nicer web UI for Transmission, with live speed graphs and Gluetun VPN status built in. It's still in development, so expect a few bugs.
 
-> *"I like building products from idea → design → code → production. 🏭"*
-> 
-> *Front-end lover with full-stack superpowers ⚡*
+**[Trankil](https://github.com/Arkmind/trankil)** is a calm theme for [degoog](https://github.com/degoog-org/degoog), the self-hosted search aggregator, plus 50 widgets that answer you directly. Type "12 € in yen" or "movies with charlie cox" and a card shows up above the links.
 
----
+**[Pathfilter](https://pathfilter.app/)** asks shoppers a few questions and takes them to the right product. It plugs into an existing online shop.
 
-## 🏢 Professional Work
+### What I build with
 
-### [Scriptor Artis](https://www.scriptor-artis.com/)
-**Deeptech Technology Solutions Provider** | Specializing in Knowledge Management & AI
+Mostly React, TypeScript and Next.js. Node or Python when there's a back end, Docker to ship it, and Figma before any of that. Security is the hobby nobody pays me for.
 
-Working on cutting-edge cognitive technologies:
-- 🧠 **Devana.ai** - AI-powered assistant for data classification and knowledge enhancement
-  - Real-time text scanning and qualified reading
-  - Advanced search engine across devices and web
-  - Document storage with dedicated cloud
-  - AI customization that learns from your searches
-  - Writing assistance for structure, syntax, and sourcing
-- 📊 **Clavus.io** - Intelligent Digital Workplace for information organization
-  - Team collaboration platform
-  - Custom CRM development
-  - iOS & Android app creation
-  - Centralized data management
-
-**Tech Stack:** NLP AI, NoCode/Low-Code, Big Data, GenAI
-
----
-
-## 🚀 Side Projects & Ventures
-
-### [Pathfilter](https://pathfilter.app/) - E-commerce Product Funnel Platform
-**Role: CTO & Co-Founder**
-
-A SaaS solution that helps customers find the right products through intuitive question funnels.
-
-**What it does:**
-- 🎯 Guides customers to perfect products through smart questionnaires
-- 📈 Boosts conversions and increases average cart value
-- 🛍️ Simplifies buying decisions for e-commerce
-- 🔌 Embeds seamlessly into existing websites
-
-**My Role:** Leading technical architecture, development strategy, and implementation of the platform.
-
-**Pricing Model:** Usage-based (6% per transaction for standard, custom for business)
-
----
-
-## 💻 Featured Open Source Projects
-
-### [Shadmission](https://github.com/Arkmind/shadmission) ⭐ 4
-> *A modern, beautiful web UI for Transmission BitTorrent client*
-
-Built with **React 19**, **shadcn/ui**, **Tailwind CSS 4**, and **TypeScript**
-
-**Features:**
-- 🎨 Beautiful modern interface with dark/light mode
-- 📊 Real-time statistics with WebSocket updates
-- 📈 Historical data visualization (24 hours)
-- 🔒 Native Gluetun VPN integration
-- 📱 Fully responsive design
-- ⚡ Fast & lightweight with Vite
-
-**Architecture:**
-- Frontend: React + shadcn/ui + Recharts
-- Backend: Node.js + Express + WebSocket + SQLite
-- Deployment: Docker Compose with Gluetun VPN
-
-### [Stancer API](https://github.com/Arkmind/stancer-api) ⭐ 5
-> *Node.js library for Stancer payment processing*
-
-Official TypeScript library providing convenient access to the Stancer API for server-side JavaScript applications.
-
-**Tech:** TypeScript, Node.js, Payment Gateway Integration
-
----
-
-## 🛠️ Tech Stack & Skills
-
-```typescript
-// Frontend Development ❤️ My Passion
-import { 
-  React19,
-  ReactRouter,
-  ReactQuery,
-  CustomHooks,
-  ContextAPI 
-} from '@arkmind/react-ecosystem';
-
-import { 
-  AdvancedTypes,
-  Generics,
-  TypeInference,
-  StrictMode 
-} from '@arkmind/typescript';
-
-import { 
-  AppRouter,
-  ServerComponents,
-  APIRoutes,
-  SSR,
-  SSG,
-  ISR 
-} from '@arkmind/nextjs';
-
-import { 
-  TailwindCSS,
-  ShadcnUI,
-  CSSModules,
-  StyledComponents 
-} from '@arkmind/styling';
-
-import { Zustand, ReduxToolkit, TanStackQuery } from '@arkmind/state-management';
-import { Vite, Webpack, Turbopack, SWC } from '@arkmind/build-tools';
-import { Vitest, Jest, ReactTestingLibrary, Playwright } from '@arkmind/testing';
-
-// Backend Development - Full Stack Expert
-import { Express, Fastify, WebSocket, RestAPI } from '@arkmind/nodejs';
-import { Flask, FastAPI, DataProcessing } from '@arkmind/python';
-import { SpringBoot, Hibernate, Maven } from '@arkmind/java';
-import { PostgreSQL, SQLite, MongoDB, Redis } from '@arkmind/databases';
-import { Prisma, Drizzle, TypeORM } from '@arkmind/orms';
-
-// AI & Machine Learning
-import { 
-  NLP,
-  GenAI,
-  LangChain,
-  OpenAI,
-  PromptEngineering 
-} from '@arkmind/ai-ml';
-
-// DevOps & Infrastructure
-import { Docker, DockerCompose, MultiStageBuilds } from '@arkmind/containers';
-import { GitHubActions, AutomatedTesting, Deployment } from '@arkmind/cicd';
-import { Gluetun, SecureArchitectures } from '@arkmind/security';
-import { RealtimeMetrics, WebSocketStreaming } from '@arkmind/monitoring';
-
-// Design & Product
-import { Figma, AdobeCreativeSuite, Prototyping } from '@arkmind/design-tools';
-import { 
-  UserResearch,
-  Wireframing,
-  DesignSystems,
-  Accessibility 
-} from '@arkmind/ux-ui';
-
-import { DesignThinking, UserCenteredDesign } from '@arkmind/methodology';
-
-// Leadership & Management
-import { Scrum, Kanban, SprintPlanning, Retrospectives } from '@arkmind/agile';
-import { 
-  Roadmapping,
-  UserStories,
-  StakeholderManagement 
-} from '@arkmind/product-management';
-
-import { 
-  TechnicalLeadership,
-  CodeReview,
-  Mentoring 
-} from '@arkmind/team-leadership';
-
-// Areas of Interest & Continuous Learning
-import * as Cybersecurity from '@arkmind/security-research';
-import * as WebPerformance from '@arkmind/optimization';
-import * as CreativeCoding from '@arkmind/webgl-experiments';
-import * as DataVisualization from '@arkmind/data-viz';
-
-export default Arkmind;
-```
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Arkmind&theme=github-dark&hide_border=true)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arkmind&theme=github_dark)
----
-
-## 💡 Current Focus
-
-- 👨‍💻 **Web Engineer @ Scriptor Artis** - Building AI-powered knowledge management solutions with React & Next.js
-- 🚀 **CTO @ Pathfilter** - Leading technical strategy for e-commerce conversion optimization
-- 🎨 Crafting beautiful, performant user interfaces with React, TypeScript, and modern CSS
-- 🤖 Integrating AI capabilities into web applications
-- 🛠️ Contributing to open source projects and building developer tools
-- 📚 Exploring new frontiers in frontend architecture, AI, and cybersecurity
-- 🌱 Always learning, always building
-
----
-
-<div align="center">
-
-### 🚀 "From idea to production - let's build something amazing together!"
-
-[![GitHub followers](https://img.shields.io/github/followers/Arkmind?label=Follow&style=social)](https://github.com/Arkmind)
-
-</div>
+<sub>The bridge is loosely the Pont Neuf, minus a few arches. Switch GitHub to dark mode to see it at night.</sub>
